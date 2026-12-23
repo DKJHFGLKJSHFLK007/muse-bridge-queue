@@ -1,0 +1,6 @@
+{
+  "envId": "your-cloudbase-env-id",
+  "functionName": "muse-bridge-queue",
+  "note": "CloudBase environment config. This file contains only an environment ID placeholder - no credentials or tokens. Set BRIDGE_TOKEN as a function environment variable before deploying (see index.js header).",
+  "version": "1.0.0"
+}

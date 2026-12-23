@@ -1,0 +1,15 @@
+# Real configuration and credentials - never commit
+agent/config.json
+*.env
+.env.*
+
+# Logs and runtime state
+*.log
+__pycache__/
+*.pyc
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,1 @@
+{"_comment":"Muse Windows 直驱桥 v1.0.0 — 配置示例。复制为 config.json 后填入真实值。本文件不含真实 Token，绝不提交真实 Token 进仓库、聊天或汇报。","agent_id":"my-windows-pc","codex_path":"codex","poll_interval_seconds":5,"queue_base_url":"https://<你的 CloudBase 函数地址>","token":"<现场生成的 32 字符 Token，install.ps1 会自动生成并写入 config.json>","workdir":"%USERPROFILE%\\muse-bridge\\workdir","worktree_roots":["%USERPROFILE%"]}
