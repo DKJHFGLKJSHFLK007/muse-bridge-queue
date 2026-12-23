@@ -1,6 +1,10 @@
 # muse-bridge-queue
 
-**Version 1.0.0**
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
+![Python](https://img.shields.io/badge/python-3.x-yellow.svg)
+![Node](https://img.shields.io/badge/node-20-brightgreen.svg)
+![Inbound ports](https://img.shields.io/badge/inbound%20ports-zero-orange.svg)
 
 A lightweight task bridge that lets a cloud AI agent dispatch real work to a
 Windows PC — without opening any inbound port on the PC.
